@@ -96,15 +96,15 @@ const App = () => {
                         <div className="projects-grid">
                             <div className="project-card">
                                 <div className="project-img">
-                                    <img src="/img/image.png" alt="Shop Mã Nguồn" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                    <img src="/img/image.png" alt="Houzing" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                                 </div>
                                 <div className="project-info">
-                                    <h3>Shop Mã Nguồn</h3>
-                                    <p>Nơi bán và chia sẻ mã nguồn.</p>
+                                    <h3>Houzing</h3>
+                                    <p>Nền tảng bất động sản.</p>
                                     <div className="project-tags">
                                         <span>Nodejs</span>
                                     </div>
-                                    <a href="https://shop.dungkon.xyz/" className="project-link">Demo <i className="fas fa-external-link-alt"></i></a>
+                                    <a href="https://80-sigma.vercel.app/" className="project-link">Demo <i className="fas fa-external-link-alt"></i></a>
                                 </div>
                             </div>
                         </div>
